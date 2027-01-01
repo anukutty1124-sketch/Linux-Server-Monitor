@@ -56,6 +56,8 @@ Created as a beginner Linux and Bash scripting Project
 - Monitor CPU and memory usage continously
 - Add alerts for high disk usage.
 
+##Project Screenshot
+![Linux Server Monitor Output](screenshots/server-monitor.png.jpeg)
 
 
 
