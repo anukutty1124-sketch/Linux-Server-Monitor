@@ -57,7 +57,7 @@ Created as a beginner Linux and Bash scripting Project
 - Add alerts for high disk usage.
 
 ##Project Screenshot
-![Linux Server Monitor Output](screenshots/server-monitor.png.jpeg)
+![Linux Server Monitor Output](screenshots/server-monitor.jpg)
 
 
 
