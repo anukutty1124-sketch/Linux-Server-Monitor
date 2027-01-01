@@ -16,6 +16,7 @@ This project collects basic Linux system information and displays server health 
 - Checks disk space
 - Displays running processes
 - Saves monitoring reports in log files
+- Automatically generates monitoring reports for every 5 minutes using cron
 
 # Technologies used
 - Ubuntu Linux(WSL2)
